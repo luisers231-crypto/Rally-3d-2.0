@@ -1,0 +1,6 @@
+{
+  "name": "Apex Rally World Championship",
+  "description": "Simulador de rally 3D fotorrealista con físicas AWD, 6 vehículos Rally1/Rally2, 20 países y telemetría WRC en tiempo real.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
